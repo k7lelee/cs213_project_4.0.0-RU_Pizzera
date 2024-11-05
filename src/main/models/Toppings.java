@@ -1,6 +1,6 @@
 package main.models;
 
-public enum topping {
+public enum Toppings {
     SAUSAGE, PEPPERONI, BBQ_CHICKEN, BEEF, HAM, BACON,
     GREEN_PEPPER, ONION, MUSHROOM, PINEAPPLE, SPINACH,
     PROVOLONE, CHEDDAR
