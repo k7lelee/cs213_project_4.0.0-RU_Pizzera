@@ -1,4 +1,4 @@
-package main.models;
+package main;
 
 public interface PizzaFactory {
     Pizza createDeluxe();

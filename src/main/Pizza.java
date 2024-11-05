@@ -1,4 +1,8 @@
-package main.models;
+package main;
+
+import main.enumerators.Crust;
+import main.enumerators.Size;
+import main.enumerators.Toppings;
 
 import java.util.ArrayList;
 
@@ -13,7 +17,6 @@ public abstract class Pizza {
 
     public abstract double price();
 
-    // Getters and Setters
     public ArrayList<Toppings> getToppings() {
         return toppings;
     }

@@ -1,4 +1,4 @@
-package main.models;
+package main.enumerators;
 
 public enum Size {
     SMALL, MEDIUM, LARGE

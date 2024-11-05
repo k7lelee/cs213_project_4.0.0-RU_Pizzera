@@ -1,4 +1,4 @@
-package main.models;
+package main.enumerators;
 
 public enum Toppings {
     SAUSAGE, PEPPERONI, BBQ_CHICKEN, BEEF, HAM, BACON,
