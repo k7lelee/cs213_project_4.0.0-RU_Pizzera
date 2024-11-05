@@ -15,50 +15,35 @@ public class PizzaStyle implements PizzaFactory {
 
     public Pizza createDeluxe() {
         Pizza pizza = new Deluxe();
-        if (style.equalsIgnoreCase("Chicago")) {
-            pizza.setCrust(Crust.DEEP_DISH);
-        }
-
-        if (style.equalsIgnoreCase("New York")) {
-            pizza.setCrust(Crust.BROOKLYN);
-        }
+        pizza.setCrust(getCrustStyle("Deluxe"));
         return pizza;
     }
 
     public Pizza createMeatzza() {
         Pizza pizza = new Meatzza();
-        if (style.equalsIgnoreCase("Chicago")) {
-            pizza.setCrust(Crust.STUFFED);
-        }
-
-        if (style.equalsIgnoreCase("New York")) {
-            pizza.setCrust(Crust.HAND_TOSSED);
-        }
+        pizza.setCrust(getCrustStyle("Meatzza"));
         return pizza;
     }
 
     public Pizza createBBQChicken() {
         Pizza pizza = new BBQChicken();
-        if (style.equalsIgnoreCase("Chicago")) {
-            pizza.setCrust(Crust.PAN);
-        }
-
-        if (style.equalsIgnoreCase("New York")) {
-            pizza.setCrust(Crust.THIN);
-        }
+        pizza.setCrust(getCrustStyle("BBQChicken"));
         return pizza;
     }
 
     public Pizza createBuildYourOwn() {
         Pizza pizza = new BuildYourOwn();
-        if (style.equalsIgnoreCase("Chicago")) {
-            pizza.setCrust(Crust.PAN);
-        }
-
-        if (style.equalsIgnoreCase("New York")) {
-            pizza.setCrust(Crust.HAND_TOSSED);
-        }
+        pizza.setCrust(getCrustStyle("BuildYourOwn"));
         return pizza;
+    }
+
+    private Crust getCrustStyle(String pizzaType) {
+        return switch (pizzaType) {
+            case "Meatzza" -> style.equalsIgnoreCase("Chicago") ? Crust.STUFFED : Crust.HAND_TOSSED;
+            case "BBQChicken" -> style.equalsIgnoreCase("Chicago") ? Crust.PAN : Crust.THIN;
+            case "BuildYourOwn" -> style.equalsIgnoreCase("Chicago") ? Crust.PAN : Crust.HAND_TOSSED;
+            default -> style.equalsIgnoreCase("Chicago") ? Crust.DEEP_DISH : Crust.BROOKLYN;
+        };
     }
 
     public String getStyle() {
