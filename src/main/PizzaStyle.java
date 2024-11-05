@@ -9,10 +9,6 @@ import main.pizza_type.Meatzza;
 public class PizzaStyle implements PizzaFactory {
     private final String style;
 
-    public PizzaStyle(String style) {
-        this.style = style;
-    }
-
     public static String crustStyle(Crust crust) {
         return switch (crust) {
             case DEEP_DISH, PAN, STUFFED -> "Chicago";
@@ -53,5 +49,9 @@ public class PizzaStyle implements PizzaFactory {
         Pizza pizza = new BuildYourOwn();
         pizza.setCrust(getCrustForPizza("BuildYourOwn"));
         return pizza;
+    }
+
+    public PizzaStyle(String style) {
+        this.style = style;
     }
 }

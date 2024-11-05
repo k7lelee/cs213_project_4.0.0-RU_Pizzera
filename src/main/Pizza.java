@@ -15,8 +15,6 @@ public abstract class Pizza {
         toppings = new ArrayList<>();
     }
 
-    public abstract double price();
-
     public ArrayList<Toppings> getToppings() {
         return toppings;
     }
@@ -40,4 +38,6 @@ public abstract class Pizza {
     public void setSize(Size size) {
         this.size = size;
     }
+
+    public abstract double price();
 }
