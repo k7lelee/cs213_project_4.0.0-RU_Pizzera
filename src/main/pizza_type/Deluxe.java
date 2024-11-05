@@ -6,7 +6,6 @@ import main.enumerators.Toppings;
 public class Deluxe extends Pizza {
 
     public Deluxe() {
-        super();
         getToppings().add(Toppings.SAUSAGE);
         getToppings().add(Toppings.PEPPERONI);
         getToppings().add(Toppings.GREEN_PEPPER);

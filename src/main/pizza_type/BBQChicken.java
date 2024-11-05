@@ -6,7 +6,6 @@ import main.enumerators.Toppings;
 public class BBQChicken extends Pizza {
 
     public BBQChicken() {
-        super();
         getToppings().add(Toppings.BBQ_CHICKEN);
         getToppings().add(Toppings.GREEN_PEPPER);
         getToppings().add(Toppings.PROVOLONE);

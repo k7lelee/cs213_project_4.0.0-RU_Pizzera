@@ -6,7 +6,6 @@ import main.enumerators.Toppings;
 public class BuildYourOwn extends Pizza {
 
     public BuildYourOwn() {
-        super();
     }
 
     public double price() {
